@@ -1,0 +1,19 @@
+# Dependencias
+# Base de datos
+mysql-connector-python>=8.2.0
+pymysql>=1.1.0
+
+# Análisis de datos
+pandas>=2.2.0
+numpy>=1.24.0
+
+# API
+flask>=3.0.0
+flask-cors>=4.0.0
+
+# Utilidades
+python-dotenv>=1.0.0
+requests>=2.31.0
+
+# Logging y configuración
+pyyaml>=6.0.1

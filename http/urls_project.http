@@ -1,0 +1,13 @@
+### Ventas por Categoría (Endpoint Principal)
+GET http://localhost:5001/api/ventas/categoria
+Accept: application/json
+
+### Ventas Detalladas por Mes y Categoría 
+GET http://localhost:5001/api/ventas/detalle
+Accept: application/json
+
+### Top 5 Clientes
+GET http://localhost:5001/api/clientes/top
+Accept: application/json
+
+
